@@ -32,12 +32,29 @@
 
 ## 安裝
 
-1. 從 [Releases](../../releases/latest) 下載 `WoWTranslateThis-版本.zip`，整個解壓縮。
-2. 雙擊 `WoWTranslateThis\WoWTranslateThis.bat`。第一次會出現黑色視窗，按 1 同意下載執行環境（約 50 MB）。
-3. 選擇遊戲，按「安裝」，再按「開啟」。
-4. 按「開始自動設定」，照建議下載模型。
-5. 看過試翻結果，按「使用這個方式」，再按「完成」。
+**解壓縮到哪裡都可以，不用自己找遊戲資料夾。** 安裝程式會自動找到遊戲，裝到正確的位置。
+
+1. 從 [Releases](../../releases/latest) 下載 `WoWTranslateThis-版本.zip`。
+2. 在檔案上按右鍵，選「解壓縮全部」，例如放在桌面。不要直接在壓縮檔裡開啟。
+3. 打開解壓縮出來的 `WoWTranslateThis` 資料夾，雙擊 `WoWTranslateThis.bat`。第一次會出現黑色視窗，按 1 同意下載執行環境（約 50 MB）。
+4. 視窗會列出自動找到的遊戲。勾選永恆版本或正式服，按「安裝」，再按「開啟」。
+5. 按「開始自動設定」，照建議下載模型。看過試翻結果，按「使用這個方式」，再按「完成」。
 6. 完全關閉遊戲再重開，點聊天訊息旁的「譯」。
+
+安裝完成後，解壓縮出來的資料夾可以刪除。之後從桌面捷徑，或遊戲插件資料夾裡的 `WoWTranslateThis.bat` 開啟。
+
+<details>
+<summary>找不到遊戲，或想自己放</summary>
+
+- 找不到遊戲：按「選擇遊戲資料夾」，選「World of Warcraft」資料夾。
+- 自己放：把 `WoWTranslateThis` 資料夾放進下面的位置，再雙擊裡面的 `WoWTranslateThis.bat`。
+
+| 版本 | 位置 |
+|---|---|
+| 永恆版本 | `World of Warcraft\_forever_\Interface\AddOns` |
+| 正式服 | `World of Warcraft\_retail_\Interface\AddOns` |
+
+</details>
 
 已經在用 ChatTranslate 時，會先列出要搬移和移除的內容，你同意才會執行。
 
