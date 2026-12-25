@@ -332,14 +332,16 @@ footer a { color: var(--muted); }
     <h3 class="sub">翻譯速度</h3>
     <div class="scroll" tabindex="0">
       <table>
-        <thead><tr><th>標準模型（Gemma 4 E2B）</th><th>實測</th></tr></thead>
+        <thead><tr><th>標準模型（Gemma 4 E2B）</th><th>遊戲中實測</th><th>和 1.0.0 相比，少等</th></tr></thead>
         <tbody>
-          <tr><th>一次翻一句</th><td class="num">約 1.7 秒</td></tr>
-          <tr><th>訊息很多，同時翻三句</th><td class="num">每秒約 1 句</td></tr>
+          <tr><th>聊天正在翻譯時，輸入中文翻成英文</th><td class="num">約 1.2 秒</td><td class="num">70%</td></tr>
+          <tr><th>三句聊天全部翻完</th><td class="num">沒有測</td><td class="num">37～57%</td></tr>
+          <tr><th>輸入一句中文翻成英文</th><td class="num">約 1.2 秒</td><td class="num">14～25%</td></tr>
+          <tr><th>收到一句英文翻成中文</th><td class="num">約 1.1 秒</td><td class="num">10～39%</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="small" style="margin-top:12px">實測環境：RTX 3050 8 GB，永恆版本，遊戲在前景，上限 60 FPS。翻譯時幀數可能下降。結果會因顯示卡、畫質和場景而不同；剛進入遊戲或換場景時，翻譯會比較慢。</p>
+    <p class="small" style="margin-top:12px">1.0.1 在 RTX 3050 8 GB 的結果。遊戲中實測：永恆版本，平均 40 FPS，從送出到譯文可以顯示。和 1.0.0 相比：沒有開遊戲，只算翻譯的時間，範圍是 NVIDIA CUDA 和自動安裝的通用引擎兩種結果。翻譯時幀數可能下降。結果會因顯示卡、畫質和場景而不同；剛進入遊戲或換場景時，翻譯會比較慢。在遊戲裡輸入 <code>/wtt speed</code> 可以測自己的電腦。</p>
   </div>
 </section>
 
