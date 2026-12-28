@@ -331,10 +331,23 @@ footer a { color: var(--muted); }
         </tbody>
       </table>
     </div>
+    <h3 class="sub">8 GB 顯示卡，也能順順跑較準確的 E4B</h3>
+    <div class="scroll" tabindex="0">
+      <table>
+        <thead><tr><th>精簡版模型</th><th>標準：Gemma 4 E2B</th><th>較準確：Gemma 4 E4B</th></tr></thead>
+        <tbody>
+          <tr><th>下載</th><td class="num">2.07 GB（原版 3.35 GB）</td><td class="num">3.54 GB（原版 5.15 GB）</td></tr>
+          <tr><th>佔用顯示卡記憶體</th><td class="num">約 1.5 GB，少約 180 MB</td><td class="num">約 2.9 GB，少約 300 MB</td></tr>
+          <tr><th>邊玩邊翻，一句</th><td class="num">約 1～2 秒</td><td class="num">約 1.5～3 秒</td></tr>
+          <tr><th>適合的顯示卡</th><td>6 GB 以上</td><td>8 GB 以上，其他程式不要開太多</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small" style="margin-top:12px">精簡版只保留英文和繁體中文的字詞，沒有重新訓練。用 64 句聊天和原版比較，標準有 62 句、較準確有 64 句的翻譯完全相同。速度是 1.1.0 在 RTX 3050 8 GB、永恆版本中實測，遊戲畫面很吃力時會更久。E4B 原版在同一台電腦要 10 秒以上，不過測試的地點不同。</p>
     <h3 class="sub">翻譯速度</h3>
     <div class="scroll" tabindex="0">
       <table>
-        <thead><tr><th>標準模型（Gemma 4 E2B）</th><th>遊戲中實測</th><th>和 1.0.0 相比，少等</th></tr></thead>
+        <thead><tr><th>標準模型原版（Gemma 4 E2B）</th><th>遊戲中實測</th><th>和 1.0.0 相比，少等</th></tr></thead>
         <tbody>
           <tr><th>聊天正在翻譯時，輸入中文翻成英文</th><td class="num">約 1.2 秒</td><td class="num">70%</td></tr>
           <tr><th>三句聊天全部翻完</th><td class="num">沒有測</td><td class="num">37～57%</td></tr>
